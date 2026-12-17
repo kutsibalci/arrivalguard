@@ -30,3 +30,6 @@ data/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Claude Code local settings (may contain secrets)
+**/.claude/settings.local.json
